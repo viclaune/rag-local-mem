@@ -87,7 +87,7 @@ O Streamlit abrirá a aplicação no navegador (normalmente em <http://localhost
 2. Aguarde o processamento (chunking + embeddings). Na primeira vez, o modelo de embeddings será baixado.
 3. Digite sua pergunta sobre o conteúdo do documento e aguarde a resposta.
 
-> **Observação:** o PDF enviado é salvo temporariamente como `arquivo.pdf` na pasta do projeto e é sobrescrito a cada novo upload. Recomenda-se manter `*.pdf` no `.gitignore`.
+> **Observação:** o PDF enviado é salvo temporariamente como `arquivo.pdf` na pasta do projeto e é sobrescrito a cada novo upload.
 
 Para fins de estudo, o script também imprime no terminal os chunks gerados, seus embeddings e a dimensão de cada vetor, além dos logs detalhados (`verbose`) das chains do LangChain.
 
